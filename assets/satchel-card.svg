@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="230" viewBox="0 0 1100 230" role="img" aria-labelledby="title">
+<title id="title">Satchel, private AI for Mac</title>
+<defs><linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10251C"/><stop offset="1" stop-color="#07100C"/></linearGradient><pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#B6D6C1" stroke-opacity=".06"/></pattern></defs>
+<rect width="1100" height="230" rx="18" fill="url(#p)"/><rect width="1100" height="230" rx="18" fill="url(#g)"/>
+<g fill="none" stroke="#78B991" stroke-opacity=".45"><rect x="825" y="42" width="190" height="145" rx="18"/><rect x="850" y="62" width="140" height="105" rx="10"/><path d="M872 94h96M872 112h70M872 130h84"/></g>
+<circle cx="920" cy="114" r="5" fill="#78B991"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="62" y="65" fill="#8CB99A" font-size="12" letter-spacing="4">FEATURED PROJECT  /  001</text><text x="58" y="132" fill="#F0F5F0" font-size="58" font-weight="700" letter-spacing="-2">SATCHEL</text><text x="62" y="169" fill="#C1D8C8" font-size="19">Your own private AI assistant for the Mac.</text><text x="62" y="199" fill="#83A892" font-size="12" letter-spacing="2">LOCAL FIRST  ·  PORTABLE  ·  OPEN SOURCE</text></g>
+<rect x="1" y="1" width="1098" height="228" rx="17" fill="none" stroke="#6D9E7D" stroke-opacity=".35"/>
+</svg>

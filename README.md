@@ -122,6 +122,10 @@ Make it better.
 
 <br>
 
+<img src="https://raw.githubusercontent.com/art-ship-it/art-ship-it/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake">
+
+<br>
+
 <img src="https://github-readme-stats.vercel.app/api?username=art-ship-it&show_icons=true&hide_border=true&bg_color=0d1512&title_color=9be7c4&text_color=c5d6ce&icon_color=36c98f&rank_icon=github" height="165" alt="GitHub statistics">
 &nbsp;
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=art-ship-it&layout=compact&hide_border=true&bg_color=0d1512&title_color=9be7c4&text_color=c5d6ce" height="165" alt="Most used programming languages">

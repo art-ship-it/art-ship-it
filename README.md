@@ -4,19 +4,13 @@
 
 <br>
 
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=900&color=43D9A3&center=true&vCenter=true&width=650&lines=Turning+ideas+into+working+software.;Building+Satchel%2C+one+commit+at+a+time.;Curious+by+default.+Always+building." alt="Animated introduction">
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=900&color=43D9A3&center=true&vCenter=true&width=650&lines=Turning+ideas+into+working+software.;Building+Satchel%2C+one+commit+at+a+time.;Curious+by+default.+Always+building." alt="Animated introduction">
 
 <br><br>
 
-<a href="https://github.com/art-ship-it?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-143D32?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories">
-</a>
-&nbsp;
-<a href="https://github.com/art-ship-it/satchel">
-  <img src="https://img.shields.io/badge/FEATURED-SATCHEL-1C2924?style=for-the-badge&logo=apple&logoColor=white" alt="Featured project Satchel">
-</a>
+<a href="https://github.com/art-ship-it?tab=repositories"><strong>EXPLORE REPOSITORIES ↗</strong></a>
+&nbsp;&nbsp; · &nbsp;&nbsp;
+<a href="https://github.com/art-ship-it/satchel"><strong>FEATURED PROJECT: SATCHEL ↗</strong></a>
 
 </div>
 
@@ -46,8 +40,8 @@ Practical tools and private, on-device experiences.
 **PRODUCT DESIGN**  
 Interfaces, usability and thoughtful details.
 
-**LEARNING**  
-Mathematics, engineering and new ideas.
+**ENGINEERING**  
+How things work, and how to make them better.
 
 </td>
 </tr>
@@ -114,33 +108,27 @@ Make it better.
 
 <br>
 
-## 05 / GITHUB ACTIVITY
+## 05 / IN THE WORKS
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=art-ship-it&bg_color=0d1512&color=9be7c4&line=36c98f&point=d5fff0&area=true&area_color=174b38&hide_border=true&custom_title=THE%20BUILD%20LOG" width="100%" alt="GitHub contribution activity graph">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2400&pause=800&color=43D9A3&center=true&vCenter=true&width=620&lines=Designing+and+building+Satchel.;Exploring+new+software+ideas.;Making+small+details+feel+right." alt="Animated current projects">
 
-<br>
+<br><br>
 
-<img src="https://raw.githubusercontent.com/art-ship-it/art-ship-it/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake">
-
-<br>
-
-<img src="https://github-readme-stats.vercel.app/api?username=art-ship-it&show_icons=true&hide_border=true&bg_color=0d1512&title_color=9be7c4&text_color=c5d6ce&icon_color=36c98f&rank_icon=github" height="165" alt="GitHub statistics">
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=art-ship-it&layout=compact&hide_border=true&bg_color=0d1512&title_color=9be7c4&text_color=c5d6ce" height="165" alt="Most used programming languages">
+<a href="https://github.com/art-ship-it?tab=repositories"><strong>FOLLOW THE BUILDS ↗</strong></a>
 
 </div>
 
 <br>
 
-## 06 / CURRENTLY
+## 06 / CURRENT FOCUS
 
-| FOCUS | STATUS |
+| AREA | STATUS |
 |:---|:---|
-| Learning | Mathematics and software development |
+| Building | Satchel and other software projects |
 | Exploring | New ideas in technology and AI |
-| Building | Satchel and other projects |
+| Interested in | Product design, engineering and open source |
 | Always open to | Interesting problems and creative collaboration |
 
 <br>
@@ -149,13 +137,11 @@ Make it better.
 
 ### LET'S BUILD SOMETHING INTERESTING.
 
-<a href="https://github.com/art-ship-it">
-  <img src="https://img.shields.io/badge/GITHUB-@ART--SHIP--IT-143D32?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile">
-</a>
+<a href="https://github.com/art-ship-it"><strong>GITHUB / @ART-SHIP-IT ↗</strong></a>
 
 <br><br>
 
-<sub>INDEPENDENTLY BUILT · CONSTANTLY LEARNING · ALWAYS ITERATING</sub>
+<sub>INDEPENDENTLY BUILT · ALWAYS ITERATING</sub>
 
 <br><br>
 

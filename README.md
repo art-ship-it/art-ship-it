@@ -1,103 +1,148 @@
- <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:071D16,50:103D2D,100:071D16&text=ARTHUR&fontColor=F5F1E8&fontSize=85&fontAlignY=45&desc=INDEPENDENT%20DEVELOPER%20%2F%20IDEA%20BUILDER&descSize=14&descColor=B9CDBF&descAlignY=65&stroke=477D62&strokeWidth=1" width="100%" />
+<div align="center">
+
+<img src="./assets/profile-header.svg" width="100%" alt="Arthur, independent developer">
+
 <br>
-<a href="https://github.com/art-ship-it">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=83B99A&center=true&vCenter=true&width=600&lines=Building+things+that+should+exist.;Exploring+local+artificial+intelligence.;Turning+ideas+into+real+projects.;Always+learning.+Always+building." />
-</a>
+
+<a href="https://github.com/art-ship-it?tab=repositories">EXPLORE REPOSITORIES</a>
+&nbsp;&nbsp; · &nbsp;&nbsp;
+<a href="https://github.com/art-ship-it/satchel">FEATURED PROJECT: SATCHEL</a>
+
 </div>
-<br>
-
-  01 / THE PERSON
-
-I’m Arthur. An independent developer, founder and enthusiastic builder.
-
-I’m interested in the intersection of software, artificial intelligence and thoughtful product design.
-
-I enjoy taking an idea, questioning how it could work, and building something tangible from it.
 
 <br>
-
-  02 / WHAT I EXPLORE
 
 <table>
 <tr>
-<td width="50%">
+<td width="58%" valign="top">
 
-01 — SOFTWARE
+### 01 / A LITTLE ABOUT ME
 
-Application development, programming and open-source projects.
+I'm Arthur, an independent developer and builder.
 
-</td>
-<td width="50%">
+I'm interested in the space where **software, emerging technology and thoughtful product design** meet.
 
-02 — ARTIFICIAL INTELLIGENCE
-
-Local LLMs, inference engines and private AI.
+I like taking an idea beyond the notes app: understanding the problem, working out how it could function, and building something real.
 
 </td>
-</tr>
-<tr>
-<td width="50%">
+<td width="42%" valign="top">
 
-03 — APPLE TECHNOLOGY
+### 02 / WHAT I'M INTO
 
-macOS, Apple silicon and desktop experiences.
+**SOFTWARE**  
+Applications, programming and open source.
 
-</td>
-<td width="50%">
+**ARTIFICIAL INTELLIGENCE**  
+New models, practical AI and local-first ideas.
 
-04 — PRODUCT DESIGN
+**PRODUCT DESIGN**  
+Interfaces, usability and technical concepts.
 
-Interfaces, architecture and technology concepts.
+**LEARNING**  
+Mathematics, engineering and how things work.
 
 </td>
 </tr>
 </table>
+
 <br>
 
-  03 / SELECTED WORK
+## 03 / SELECTED WORK
 
 <a href="https://github.com/art-ship-it/satchel">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=115&color=0B2118&text=SATCHEL&fontColor=E9F0E9&fontSize=38&fontAlign=8&fontAlignY=42&desc=PORTABLE%20LOCAL%20AI&descAlign=8&descAlignY=75&descSize=12&descColor=91B59B" width="100%" />
+<img src="./assets/satchel-card.svg" width="100%" alt="Satchel, your own private AI assistant for the Mac">
 </a>
 
-Satchel is a project exploring a more accessible and portable approach to running local AI.
+Satchel is a Mac application for running a private AI assistant locally. It is designed around portability, user control and keeping conversations on your own computer.
 
-<a href="https://github.com/art-ship-it/satchel">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-83B99A?style=flat-square&logo=github&logoColor=101A15" />
-</a>
-<br>
-
-  04 / GITHUB ACTIVITY
-
-<div align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=art-ship-it&bg_color=071D16&color=91B59B&line=478D68&point=D5E7D9&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" />
-<br>
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=art-ship-it&show_icons=true&hide_border=true&bg_color=071D16&title_color=91B59B&text_color=D5E7D9&icon_color=478D68&rank_icon=github" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=art-ship-it&layout=compact&hide_border=true&bg_color=071D16&title_color=91B59B&text_color=D5E7D9" />
+<div align="left">
+<a href="https://github.com/art-ship-it/satchel"><strong>EXPLORE SATCHEL ↗</strong></a>
+&nbsp;&nbsp; · &nbsp;&nbsp;
+<a href="https://art-ship-it.github.io/satchel/"><strong>PROJECT WEBSITE ↗</strong></a>
 </div>
+
 <br>
 
-  05 / CURRENTLY
+## 04 / THE WAY I BUILD
 
-LEARNING       Mathematics & software engineering
-EXPLORING      Artificial intelligence
-BUILDING       Satchel
-INTERESTED IN  New ideas, interesting problems & collaboration
+<table>
+<tr>
+<td align="center" width="25%">
+
+**01**
+
 <br>
 
-  06 / GET IN TOUCH
+### THINK
 
-Have an interesting idea, project or opportunity?
+Start with the problem.
 
-I’m always happy to connect with fellow builders.
+</td>
+<td align="center" width="25%">
+
+**02**
+
+<br>
+
+### EXPLORE
+
+Question the obvious.
+
+</td>
+<td align="center" width="25%">
+
+**03**
+
+<br>
+
+### BUILD
+
+Make the idea real.
+
+</td>
+<td align="center" width="25%">
+
+**04**
+
+<br>
+
+### REFINE
+
+Keep making it better.
+
+</td>
+</tr>
+</table>
+
+<br>
+
+## 05 / CURRENTLY
+
+| FOCUS | STATUS |
+|:---|:---|
+| Learning | Mathematics and software development |
+| Exploring | New ideas in technology and AI |
+| Building | Satchel and other projects |
+| Always interested in | Interesting problems and creative collaboration |
+
+<br>
+
+## 06 / FIND ME
+
+Have an interesting idea or want to collaborate? Feel free to reach out through GitHub.
 
 <div align="center">
+
 <a href="https://github.com/art-ship-it">
-<img src="https://img.shields.io/badge/GITHUB-art--ship--it-183D2D?style=for-the-badge&logo=github&logoColor=white" />
+<strong>GITHUB&nbsp; / &nbsp;@ART-SHIP-IT ↗</strong>
 </a>
 
-INDEPENDENTLY BUILT. CONSTANTLY EVOLVING.
+<br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:071D16,50:478D68,100:071D16" width="100%" />
+<sub>INDEPENDENTLY BUILT · CONSTANTLY LEARNING · ALWAYS ITERATING</sub>
+
+<br><br>
+
+<img src="./assets/profile-header.svg" width="100%" alt="">
+
 </div>
